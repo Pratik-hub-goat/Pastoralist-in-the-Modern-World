@@ -1,0 +1,1022 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b25">
+<title>Pastoralists in the Modern World | Study Extraordinary</title>
+
+<style>
+:root{
+  --bg:#101b25;
+  --panel:#192a36;
+  --panel2:#213744;
+  --cream:#f4ecd9;
+  --muted:#bdc9c8;
+  --gold:#e9bd68;
+  --green:#8fb58a;
+  --blue:#8dbbd0;
+  --red:#d88976;
+  --line:rgba(255,255,255,.13);
+  --shadow:0 18px 55px rgba(0,0,0,.3);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  min-height:100vh;
+  background:
+    radial-gradient(ellipse at 15% 0%,#29404a 0,transparent 40%),
+    radial-gradient(ellipse at 90% 100%,#263c32 0,transparent 42%),
+    var(--bg);
+  color:var(--cream);
+  font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+button,select{font:inherit}
+button{cursor:pointer}
+.app{
+  width:min(1120px,100%);
+  margin:auto;
+  padding:20px 18px 34px;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:10px 2px 20px;
+  border-bottom:1px solid var(--line);
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.brand-mark{
+  width:46px;height:46px;
+  display:grid;place-items:center;
+  border-radius:15px;
+  background:linear-gradient(145deg,#e9bd68,#a66e39);
+  color:#17232b;
+  font-size:25px;
+  box-shadow:0 7px 20px #0005;
+}
+.brand h1{
+  margin:0;
+  font-size:clamp(15px,2.5vw,21px);
+  letter-spacing:.3px;
+}
+.brand p{
+  margin:3px 0 0;
+  color:var(--muted);
+  font-size:12px;
+}
+.language{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.language label{
+  font-size:12px;
+  color:var(--muted);
+}
+select{
+  background:var(--panel2);
+  color:var(--cream);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:9px 12px;
+  outline:none;
+}
+.hero{
+  padding:30px 0 22px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:22px;
+  align-items:center;
+}
+.eyebrow{
+  color:var(--gold);
+  text-transform:uppercase;
+  letter-spacing:2px;
+  font-size:11px;
+  font-weight:800;
+}
+.hero h2{
+  margin:9px 0 12px;
+  font-size:clamp(30px,5vw,53px);
+  line-height:1.05;
+}
+.hero p{
+  max-width:650px;
+  color:var(--muted);
+  line-height:1.7;
+  margin:0;
+}
+.hero-art{
+  min-height:180px;
+  border:1px solid var(--line);
+  border-radius:22px;
+  background:linear-gradient(145deg,#344c4a,#1a3038);
+  display:grid;
+  place-items:center;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.hero-art svg{width:100%;height:auto;max-height:220px}
+.progress-wrap{margin:8px 0 18px}
+.progress-meta{
+  display:flex;
+  justify-content:space-between;
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:8px;
+}
+.progress-track{
+  height:6px;
+  background:#ffffff18;
+  border-radius:20px;
+  overflow:hidden;
+}
+.progress-fill{
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg,var(--green),var(--gold));
+  transition:width .35s ease;
+}
+.stage-nav{
+  display:flex;
+  gap:8px;
+  overflow-x:auto;
+  padding:4px 0 13px;
+  scrollbar-width:thin;
+}
+.stage-dot{
+  flex:0 0 auto;
+  border:1px solid var(--line);
+  color:var(--muted);
+  background:#ffffff08;
+  padding:8px 12px;
+  border-radius:999px;
+  font-size:11px;
+}
+.stage-dot.active{
+  color:#17232b;
+  background:var(--gold);
+  border-color:var(--gold);
+  font-weight:800;
+}
+.scene{
+  display:none;
+  animation:sceneIn .45s ease both;
+}
+.scene.active{display:block}
+@keyframes sceneIn{
+  from{opacity:0;transform:translateY(12px)}
+  to{opacity:1;transform:translateY(0)}
+}
+.scene-card{
+  background:linear-gradient(145deg,#1b2d39,#172731);
+  border:1px solid var(--line);
+  border-radius:22px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.scene-top{
+  padding:23px 24px 12px;
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:14px;
+}
+.scene-number{
+  color:var(--gold);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1.5px;
+}
+.scene h3{
+  margin:7px 0 0;
+  font-size:clamp(22px,3.5vw,32px);
+  line-height:1.18;
+}
+.scene-tag{
+  flex:0 0 auto;
+  border:1px solid #e9bd6866;
+  color:var(--gold);
+  border-radius:999px;
+  padding:7px 10px;
+  font-size:11px;
+}
+.visual{
+  margin:8px 22px 0;
+  min-height:235px;
+  border-radius:17px;
+  background:
+    linear-gradient(180deg,#8eb9bd 0%,#c8c69b 57%,#657d5c 58%,#344c3c 100%);
+  overflow:hidden;
+  display:grid;
+  place-items:center;
+  position:relative;
+}
+.visual svg{width:100%;height:100%;min-height:235px;display:block}
+.visual-caption{
+  position:absolute;
+  bottom:10px;left:12px;
+  background:#101b25d9;
+  color:#fff1d3;
+  padding:7px 10px;
+  border-radius:8px;
+  font-size:11px;
+}
+.scene-content{
+  padding:20px 24px 24px;
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:20px;
+}
+.narration-text{
+  color:#e8e2d4;
+  font-size:15px;
+  line-height:1.8;
+  white-space:pre-line;
+}
+.fact-panel{
+  background:#ffffff08;
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:15px;
+}
+.fact-panel h4{
+  margin:0 0 10px;
+  color:var(--gold);
+  font-size:13px;
+  letter-spacing:.5px;
+}
+.fact-panel ul{
+  margin:0;
+  padding-left:18px;
+  color:var(--muted);
+  font-size:13px;
+  line-height:1.8;
+}
+.fact-panel li+li{margin-top:5px}
+.quote{
+  border-left:3px solid var(--gold);
+  padding:10px 13px;
+  margin-top:13px;
+  background:#e9bd680c;
+  color:#e7d8b8;
+  font-size:13px;
+  line-height:1.7;
+}
+.controls{
+  margin:17px 0 0;
+  padding:15px;
+  background:#ffffff08;
+  border:1px solid var(--line);
+  border-radius:17px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.control-group{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+}
+.control-btn{
+  border:1px solid var(--line);
+  background:var(--panel2);
+  color:var(--cream);
+  padding:10px 14px;
+  border-radius:11px;
+  font-size:12px;
+  transition:transform .15s,background .15s;
+}
+.control-btn:hover{transform:translateY(-2px);background:#34505d}
+.control-btn.primary{
+  background:var(--gold);
+  color:#1c2930;
+  border-color:var(--gold);
+  font-weight:800;
+}
+.control-btn:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.audio-status{
+  color:var(--muted);
+  font-size:12px;
+  min-height:18px;
+}
+.audio-status.speaking{color:var(--green)}
+.key-strip{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:10px;
+  margin:18px 0;
+}
+.key{
+  padding:13px;
+  border:1px solid var(--line);
+  border-radius:13px;
+  background:#ffffff08;
+}
+.key strong{
+  display:block;
+  color:var(--gold);
+  font-size:19px;
+}
+.key span{
+  color:var(--muted);
+  font-size:11px;
+}
+footer{
+  margin-top:25px;
+  padding:20px 8px 8px;
+  border-top:1px solid var(--line);
+  text-align:center;
+  color:var(--gold);
+  font-weight:800;
+  letter-spacing:.6px;
+  line-height:1.8;
+  font-size:13px;
+}
+@media(max-width:720px){
+  .hero{grid-template-columns:1fr}
+  .hero-art{min-height:145px}
+  .scene-content{grid-template-columns:1fr}
+  .scene-top{padding:19px 17px 10px}
+  .scene-content{padding:16px 17px 20px}
+  .visual{margin:8px 12px 0}
+  .key-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:430px){
+  .app{padding:12px 11px 25px}
+  header{align-items:flex-start}
+  .brand-mark{width:39px;height:39px}
+  .language{flex-direction:column;align-items:flex-end}
+  .scene-tag{display:none}
+  .control-btn{padding:9px 11px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="app">
+
+<header>
+  <div class="brand">
+    <div class="brand-mark">🐑</div>
+    <div>
+      <h1>STUDY EXTRAORDINARY</h1>
+      <p>Class 9 History · Chapter V</p>
+    </div>
+  </div>
+  <div class="language">
+    <label for="languageSelect">NARRATION</label>
+    <select id="languageSelect" aria-label="Choose narration language">
+      <option value="en">English</option>
+      <option value="bn">বাংলা</option>
+      <option value="hi">हिन्दी</option>
+    </select>
+  </div>
+</header>
+
+<section class="hero">
+  <div>
+    <div class="eyebrow">History · Class IX</div>
+    <h2>Pastoralists in the Modern World</h2>
+    <p>
+      Discover how pastoral communities moved with their herds,
+      adapted to changing seasons, faced colonial restrictions,
+      and reshaped their lives in India and Africa.
+    </p>
+  </div>
+  <div class="hero-art" aria-label="Illustration of pastoral life">
+    <svg viewBox="0 0 520 230" role="img">
+      <circle cx="420" cy="47" r="27" fill="#f4d58b"/>
+      <path d="M0 160 L100 65 185 153 278 48 390 160 470 94 520 145 V230 H0Z"
+            fill="#7d9a83"/>
+      <path d="M0 182 Q100 150 190 184 T390 174 T520 184 V230 H0Z"
+            fill="#526f52"/>
+      <path d="M0 204 Q110 176 220 203 T520 198 V230 H0Z"
+            fill="#354f3d"/>
+      <g fill="#f0e6ce" stroke="#7b6c55" stroke-width="2">
+        <ellipse cx="130" cy="174" rx="24" ry="17"/>
+        <circle cx="151" cy="165" r="10"/>
+        <path d="M111 184v20 M143 184v20" stroke="#4d4538" stroke-width="4"/>
+        <ellipse cx="190" cy="185" rx="23" ry="16"/>
+        <circle cx="210" cy="177" r="9"/>
+        <path d="M174 196v15 M202 196v15" stroke="#4d4538" stroke-width="4"/>
+      </g>
+      <g fill="#4c382c">
+        <path d="M300 150 Q294 116 310 98 Q330 78 352 99 L367 146Z"/>
+        <circle cx="337" cy="89" r="13"/>
+        <path d="M329 80l-8-15 14 8 10-10 1 18"/>
+        <path d="M318 145v45 M349 145v45" stroke="#4c382c" stroke-width="7"/>
+        <path d="M350 105q25 8 28 30" fill="none" stroke="#4c382c" stroke-width="6"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<div class="progress-wrap">
+  <div class="progress-meta">
+    <span id="progressLabel">Scene 1 of 12</span>
+    <span id="progressPercent">8%</span>
+  </div>
+  <div class="progress-track">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+</div>
+
+<nav class="stage-nav" id="stageNav" aria-label="Scene navigation">
+  <button class="stage-dot active" data-go="0">01 · Introduction</button>
+  <button class="stage-dot" data-go="1">02 · Mountains</button>
+  <button class="stage-dot" data-go="2">03 · Plateaus</button>
+  <button class="stage-dot" data-go="3">04 · Livelihoods</button>
+  <button class="stage-dot" data-go="4">05 · Colonial laws</button>
+  <button class="stage-dot" data-go="5">06 · Adaptation</button>
+  <button class="stage-dot" data-go="6">07 · Africa</button>
+  <button class="stage-dot" data-go="7">08 · Maasai land</button>
+  <button class="stage-dot" data-go="8">09 · Borders</button>
+  <button class="stage-dot" data-go="9">10 · Drought</button>
+  <button class="stage-dot" data-go="10">11 · Maasai society</button>
+  <button class="stage-dot" data-go="11">12 · Conclusion</button>
+</nav>
+
+<main id="scenes">
+
+<!-- SCENE 1 -->
+<section class="scene active" data-scene="0">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 01 · THE BIG IDEA</div>
+        <h3>Who are pastoralists?</h3>
+      </div>
+      <span class="scene-tag">Introduction</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 185L120 55 235 170 350 38 490 174 615 70 800 180V280H0Z" fill="#789a91"/>
+        <path d="M0 215Q180 160 360 220T800 210V280H0Z" fill="#496b4b"/>
+        <path d="M0 245Q200 205 400 250T800 240V280H0Z" fill="#304b38"/>
+        <g fill="#f0e5cd" stroke="#75644d" stroke-width="3">
+          <ellipse cx="220" cy="205" rx="35" ry="23"/><circle cx="250" cy="193" r="14"/>
+          <ellipse cx="305" cy="220" rx="34" ry="22"/><circle cx="333" cy="207" r="13"/>
+          <ellipse cx="390" cy="207" rx="33" ry="22"/><circle cx="416" cy="195" r="13"/>
+        </g>
+        <g stroke="#493d31" stroke-width="5">
+          <path d="M205 220v29M237 220v29M290 235v25M321 235v25M375 222v28M405 222v28"/>
+        </g>
+        <path d="M80 192q20-55 40-55t40 55" fill="none" stroke="#7a4f32" stroke-width="8"/>
+        <circle cx="120" cy="126" r="13" fill="#8c6243"/>
+        <path d="M120 140v50m0-28-22 24m22-24 22 18" stroke="#70452e" stroke-width="8" stroke-linecap="round"/>
+        <path d="M500 95h150" stroke="#f6e8bd" stroke-width="3" stroke-dasharray="9 8"/>
+        <path d="M635 85l18 10-18 10" fill="none" stroke="#f6e8bd" stroke-width="3"/>
+      </svg>
+      <div class="visual-caption">People, herds and seasonal movement</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s0"></div>
+      <aside class="fact-panel">
+        <h4>KEY IDEAS</h4>
+        <ul>
+          <li>Nomads move from one area to another to earn a living.</li>
+          <li>Pastoralists depend substantially on raising and tending livestock.</li>
+          <li>Movement is often linked to seasons, pasture and water.</li>
+          <li>The chapter examines India first, then Africa.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 2 -->
+<section class="scene" data-scene="1">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 02 · THE HIMALAYAS</div>
+        <h3>Pastoral nomads in the mountains</h3>
+      </div>
+      <span class="scene-tag">Seasonal movement</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 210L125 55 220 170 355 25 500 180 640 50 800 205V280H0Z" fill="#6c8e91"/>
+        <path d="M125 55l-30 38 30-12 24 17zM355 25l-45 60 47-20 36 27zM640 50l-35 50 39-18 26 20z" fill="#f6f2e7"/>
+        <path d="M0 210Q200 185 400 220T800 210V280H0Z" fill="#638354"/>
+        <path d="M0 245Q180 210 370 248T800 240V280H0Z" fill="#3e5d3d"/>
+        <path d="M105 215q80-80 170-35t145-5" fill="none" stroke="#f4d58b" stroke-width="5" stroke-dasharray="12 8"/>
+        <g fill="#f0e6d3"><ellipse cx="270" cy="202" rx="22" ry="16"/><circle cx="290" cy="194" r="8"/><ellipse cx="320" cy="215" rx="22" ry="16"/><circle cx="340" cy="207" r="8"/></g>
+        <g fill="#5b4334"><path d="M510 178h60v40h-60z"/><path d="M500 178l40-35 40 35z"/></g>
+        <text x="40" y="35" font-size="18" fill="#fff">WINTER</text>
+        <text x="655" y="35" font-size="18" fill="#fff">SUMMER</text>
+      </svg>
+      <div class="visual-caption">Winter lowlands ↔ summer mountain pastures</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s1"></div>
+      <aside class="fact-panel">
+        <h4>COMMUNITIES TO REMEMBER</h4>
+        <ul>
+          <li>Gujjar Bakarwals — Jammu and Kashmir.</li>
+          <li>Gaddis — Himachal Pradesh.</li>
+          <li>Gujjar cattle herders — Garhwal and Kumaon.</li>
+          <li>Bhotiyas, Sherpas and Kinnauris also practised seasonal movement.</li>
+          <li>Bugyals are high mountain meadows; bhabar is a dry forested foothill area.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 3 -->
+<section class="scene" data-scene="2">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 03 · PLATEAUS, PLAINS AND DESERTS</div>
+        <h3>Pastoral life beyond the mountains</h3>
+      </div>
+      <span class="scene-tag">India</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <circle cx="680" cy="55" r="29" fill="#f3d58b"/>
+        <path d="M0 175Q130 130 260 175T520 165T800 170V280H0Z" fill="#b7a66e"/>
+        <path d="M0 220Q180 190 360 220T800 210V280H0Z" fill="#8c8951"/>
+        <g stroke="#47613e" stroke-width="7" stroke-linecap="round">
+          <path d="M70 180v-48m0 15-17-15m17 28 18-19M130 190v-55m0 18-18-17m18 28 19-17"/>
+        </g>
+        <g fill="#4b392c">
+          <path d="M250 165q-15-48 10-64q30-18 48 10l15 54z"/>
+          <path d="M280 108q-5-30 15-35q23-2 27 20l-7 20z"/>
+          <path d="M275 160v65m38-65v65" stroke="#4b392c" stroke-width="8"/>
+        </g>
+        <g fill="#eee4d0">
+          <ellipse cx="470" cy="205" rx="28" ry="19"/><circle cx="495" cy="194" r="10"/>
+          <ellipse cx="540" cy="215" rx="28" ry="19"/><circle cx="565" cy="204" r="10"/>
+        </g>
+        <g stroke="#554532" stroke-width="4"><path d="M455 220v30m27-30v30m45-19v19m27-19v19"/></g>
+      </svg>
+      <div class="visual-caption">Shepherds, cattle herders and camel herders</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s2"></div>
+      <aside class="fact-panel">
+        <h4>GROUPS AND REGIONS</h4>
+        <ul>
+          <li>Dhangars — Maharashtra.</li>
+          <li>Gollas — cattle herders in Karnataka and Andhra Pradesh.</li>
+          <li>Kurumas and Kurubas — sheep and goats; also wove blankets.</li>
+          <li>Banjaras — moved over long distances, trading cattle and goods.</li>
+          <li>Raikas and Maru Raikas — Rajasthan; the latter herded camels.</li>
+          <li>Maldharis — Rann of Kutch.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 4 -->
+<section class="scene" data-scene="3">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 04 · LIVELIHOODS AND KNOWLEDGE</div>
+        <h3>More than just herding</h3>
+      </div>
+      <span class="scene-tag">Work and exchange</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 205Q200 165 400 210T800 195V280H0Z" fill="#647c4c"/>
+        <g fill="#d7bd7c" stroke="#755b36" stroke-width="3">
+          <path d="M75 155h155v75H75z"/><path d="M65 155l88-60 88 60z"/>
+        </g>
+        <path d="M140 175h30v55h-30z" fill="#5d4534"/>
+        <g fill="#f0e6ce">
+          <ellipse cx="370" cy="208" rx="32" ry="21"/><circle cx="398" cy="195" r="11"/>
+          <ellipse cx="455" cy="220" rx="30" ry="20"/><circle cx="481" cy="208" r="10"/>
+        </g>
+        <g fill="#98683d">
+          <path d="M610 180q-20-45 10-65q30-18 50 12l10 53z"/>
+          <circle cx="655" cy="115" r="13"/>
+          <path d="M625 175v55m35-55v55" stroke="#98683d" stroke-width="8"/>
+        </g>
+        <path d="M245 135h90m-12-12 12 12-12 12M500 135h80m-12-12 12 12-12 12"
+              fill="none" stroke="#f4d58b" stroke-width="4"/>
+      </svg>
+      <div class="visual-caption">Herding · cultivation · trade · transport</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s3"></div>
+      <aside class="fact-panel">
+        <h4>IMPORTANT EXAMPLES</h4>
+        <ul>
+          <li>Dhangars exchanged manure and grazing for rice in the Konkan.</li>
+          <li>Raikas combined cultivation with pastoralism.</li>
+          <li>Balotra and Pushkar hosted camel fairs.</li>
+          <li>Raika genealogists preserved community history through oral traditions.</li>
+          <li>Pastoral households shared work between men and women.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 5 -->
+<section class="scene" data-scene="4">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 05 · COLONIAL RULE IN INDIA</div>
+        <h3>When laws restricted pastoral life</h3>
+      </div>
+      <span class="scene-tag">Colonial policies</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <rect x="0" y="0" width="800" height="280" fill="#8a9b88"/>
+        <path d="M0 220H800V280H0Z" fill="#526a49"/>
+        <g fill="#476a4d">
+          <path d="M110 185l35-95 35 95zM135 135v70" stroke="#65482f" stroke-width="9"/>
+          <path d="M205 185l35-95 35 95zM230 135v70" stroke="#65482f" stroke-width="9"/>
+          <path d="M300 185l35-95 35 95zM325 135v70" stroke="#65482f" stroke-width="9"/>
+        </g>
+        <g stroke="#4d4238" stroke-width="5">
+          <path d="M455 85v145m65-145v145m-65-110h65m-65 65h65"/>
+        </g>
+        <rect x="570" y="85" width="145" height="110" rx="8" fill="#e9dfc5" stroke="#725b40" stroke-width="4"/>
+        <path d="M590 115h105M590 140h105M590 165h80" stroke="#947b56" stroke-width="5"/>
+        <path d="M450 55h75" stroke="#b34d43" stroke-width="6"/>
+        <path d="M480 40l30 30m0-30-30 30" stroke="#b34d43" stroke-width="6"/>
+      </svg>
+      <div class="visual-caption">Forest barriers, passes and official regulations</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s4"></div>
+      <aside class="fact-panel">
+        <h4>FOUR MAJOR MEASURES</h4>
+        <ul>
+          <li>Waste Land Rules — grazing lands taken over for cultivation.</li>
+          <li>Forest Acts — Reserved and Protected forests; restricted access.</li>
+          <li>Criminal Tribes Act, 1871 — many communities labelled criminal by birth.</li>
+          <li>Grazing Tax — tax imposed on animals grazing in pastures.</li>
+          <li>Forest permits controlled entry, exit and duration of stay.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 6 -->
+<section class="scene" data-scene="5">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 06 · CONSEQUENCES AND ADAPTATION</div>
+        <h3>Pasture loss and changing livelihoods</h3>
+      </div>
+      <span class="scene-tag">India</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 205Q160 185 320 215T800 205V280H0Z" fill="#857b4c"/>
+        <path d="M0 230L160 215 310 238 450 220 600 245 800 220V280H0Z" fill="#4b603e"/>
+        <g fill="#f0e6d3"><ellipse cx="165" cy="195" rx="27" ry="18"/><circle cx="188" cy="185" r="9"/></g>
+        <g stroke="#514434" stroke-width="5"><path d="M150 208v30m25-30v30"/></g>
+        <path d="M330 110h100m-12-12 12 12-12 12" fill="none" stroke="#f4d58b" stroke-width="5"/>
+        <g fill="#d8c59c"><path d="M500 170h110v70H500z"/><path d="M485 170l70-55 70 55z"/></g>
+        <path d="M540 190h30v50h-30z" fill="#614632"/>
+        <path d="M680 95v130m-35-95h70" stroke="#594a39" stroke-width="7"/>
+        <path d="M645 130l70 0" stroke="#594a39" stroke-width="7"/>
+      </svg>
+      <div class="visual-caption">Restrictions changed movement, herds and work</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s5"></div>
+      <aside class="fact-panel">
+        <h4>HOW PASTORALISTS ADAPTED</h4>
+        <ul>
+          <li>Reduced the size of herds.</li>
+          <li>Looked for new grazing grounds.</li>
+          <li>Combined herding with trade or cultivation.</li>
+          <li>Some bought land and settled; others became labourers.</li>
+          <li>After 1947, Raikas could no longer move into Sindh.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 7 -->
+<section class="scene" data-scene="6">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 07 · AFRICA</div>
+        <h3>Pastoralism across African grasslands</h3>
+      </div>
+      <span class="scene-tag">Africa</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <circle cx="650" cy="50" r="30" fill="#f3d28b"/>
+        <path d="M0 190L170 135 300 180 430 120 570 185 800 150V280H0Z" fill="#b18d54"/>
+        <path d="M0 220Q200 185 400 220T800 215V280H0Z" fill="#667447"/>
+        <g stroke="#4c613c" stroke-width="7">
+          <path d="M80 190v-55m0 18-18-20m18 34 20-18M720 190v-55m0 18-18-20m18 34 20-18"/>
+        </g>
+        <g fill="#5a4634">
+          <path d="M250 180q-15-60 35-65q50 5 55 65z"/>
+          <circle cx="310" cy="105" r="14"/>
+          <path d="M270 175v65m45-65v65" stroke="#5a4634" stroke-width="9"/>
+        </g>
+        <g fill="#eee2c9">
+          <ellipse cx="440" cy="208" rx="27" ry="18"/><circle cx="464" cy="197" r="9"/>
+          <ellipse cx="510" cy="215" rx="27" ry="18"/><circle cx="534" cy="204" r="9"/>
+        </g>
+        <path d="M430 75q55-65 110 0" fill="none" stroke="#fff0d0" stroke-width="4"/>
+      </svg>
+      <div class="visual-caption">Livestock and livelihoods in semi-arid and arid regions</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s6"></div>
+      <aside class="fact-panel">
+        <h4>AFRICAN PASTORAL COMMUNITIES</h4>
+        <ul>
+          <li>Bedouins, Berbers, Maasai, Somali, Boran and Turkana.</li>
+          <li>Over 22 million Africans depended on pastoral activity.</li>
+          <li>Cattle, camels, goats, sheep and donkeys were raised.</li>
+          <li>Milk, meat, skins and wool were important products.</li>
+          <li>Many also worked in trade, transport, agriculture or other jobs.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 8 -->
+<section class="scene" data-scene="7">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 08 · MAASAILAND</div>
+        <h3>How did the Maasai lose their grazing lands?</h3>
+      </div>
+      <span class="scene-tag">Land and boundaries</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 205Q180 160 350 205T800 195V280H0Z" fill="#8d9b5c"/>
+        <path d="M0 240Q200 215 400 240T800 230V280H0Z" fill="#536b43"/>
+        <path d="M330 0V280" stroke="#d7e3d2" stroke-width="5" stroke-dasharray="12 9"/>
+        <path d="M345 0V280" stroke="#9a4f43" stroke-width="3"/>
+        <g fill="#5b4835">
+          <path d="M120 175l30-75 30 75zM140 175v50" />
+          <path d="M220 185l28-68 28 68zM240 185v45"/>
+        </g>
+        <g fill="#b18c59">
+          <rect x="470" y="165" width="65" height="50"/>
+          <path d="M455 165l48-38 48 38z"/>
+          <rect x="570" y="170" width="65" height="45"/>
+          <path d="M555 170l48-38 48 38z"/>
+        </g>
+        <path d="M60 65h210" stroke="#f4d58b" stroke-width="4"/>
+        <path d="M60 65l15-10m-15 10 15 10M270 65l-15-10m15 10-15 10" stroke="#f4d58b" stroke-width="4"/>
+        <text x="75" y="45" fill="#fff" font-size="17">BEFORE</text>
+        <text x="570" y="45" fill="#fff" font-size="17">RESTRICTED LAND</text>
+      </svg>
+      <div class="visual-caption">Maasailand was divided and grazing territory reduced</div>
+    </div>
+    <div class="scene-content">
+      <div class="narration-text" data-text="s7"></div>
+      <aside class="fact-panel">
+        <h4>IMPORTANT FACTS</h4>
+        <ul>
+          <li>Maasailand once stretched from northern Kenya to northern Tanzania.</li>
+          <li>In 1885 it was divided between British Kenya and German Tanganyika.</li>
+          <li>The Maasai lost about 60% of their pre-colonial lands.</li>
+          <li>Settler cultivation and game reserves reduced grazing access.</li>
+          <li>Serengeti National Park covered 14,760 sq km of Maasai grazing land.</li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 9 -->
+<section class="scene" data-scene="8">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 09 · CLOSED BORDERS</div>
+        <h3>Movement controlled by permits</h3>
+      </div>
+      <span class="scene-tag">Africa</span>
+    </div>
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <path d="M0 210Q200 180 400 210T800 205V280H0Z" fill="#a68a57"/>
+        <path d="M380 45v190m0-160h150m-150 65h150m-150 65h150" stroke="#564b3d" stroke-width="9"/>
+                <path d="M530 45v190" stroke="#564b3d" stroke-width="9"/>
+        <path d="M545 120h80" stroke="#564b3d" stroke-width="5"/>
+        <rect x="610" y="95" width="115" height="65" rx="5" fill="#e8dfc8" stroke="#564b3d" stroke-width="3"/>
+        <path d="M625 112h80m-80 15h65m-65 15h50" stroke="#564b3d" stroke-width="3"/>
+        <path d="M90 190q35-45 70 0m-70 0v28m70-28v28" fill="none" stroke="#4c674b" stroke-width="7"/>
+        <path d="M190 190q35-45 70 0m-70 0v28m70-28v28" fill="none" stroke="#4c674b" stroke-width="7"/>
+        <path d="M290 190q35-45 70 0m-70 0v28m70-28v28" fill="none" stroke="#4c674b" stroke-width="7"/>
+        <text x="400" y="25" text-anchor="middle" font-size="18" fill="currentColor">Restricted movement</text>
+      </svg>
+    </div>
+    <div class="scene-text">
+      <p>From the late nineteenth century, colonial governments increasingly restricted the movement of African pastoralists. Maasai herders were confined to reserves and needed permits to travel outside them.</p>
+      <p>These restrictions separated pastoralists from familiar grazing grounds, markets and trading partners. Source E describes the experience of herders in Kaokoland, Namibia. Source F records police instructions from 24 November 1937 about restricting ordinary visiting passes.</p>
+    </div>
+    <div class="fact-strip">
+      <strong>Remember:</strong> Colonial borders and permits restricted movement and weakened pastoral livelihoods.
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 10 -->
+<section class="scene" data-scene="9">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 10 · DROUGHT AND LIVESTOCK</div>
+        <h3>Drought made pastoral life even harder</h3>
+      </div>
+      <span class="scene-tag">Maasai</span>
+    </div>
+
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <rect width="800" height="280" fill="#e8d8b7"/>
+        <circle cx="665" cy="65" r="36" fill="#d99b43"/>
+        <path d="M0 195Q180 165 360 200T800 190V280H0Z" fill="#b79a68"/>
+        <path d="M0 225l95-15 35 12 60-22 60 23 70-15 70 18 90-20 65 19 70-18 85 15v58H0Z" fill="#967b50"/>
+        <path d="M120 178q25-28 50 0m-50 0v24m50-24v24" stroke="#5e4c37" stroke-width="6" fill="none"/>
+        <path d="M250 183q25-28 50 0m-50 0v24m50-24v24" stroke="#5e4c37" stroke-width="6" fill="none"/>
+        <path d="M390 185q25-28 50 0m-50 0v24m50-24v24" stroke="#5e4c37" stroke-width="6" fill="none"/>
+        <path d="M520 180q25-28 50 0m-50 0v24m50-24v24" stroke="#5e4c37" stroke-width="6" fill="none"/>
+        <path d="M90 95l30-25m-5 40 40-15m-15 40 35-10" stroke="#8b795f" stroke-width="4" stroke-linecap="round"/>
+        <text x="400" y="35" text-anchor="middle" font-size="20" fill="#594b38">Drought and loss of pasture</text>
+      </svg>
+    </div>
+
+    <div class="scene-text">
+      <p>Pastoralists depended on rainfall and healthy grazing land. When drought struck, water and pasture became scarce, and livestock died in large numbers.</p>
+      <p>In Kenya in 1930, the recorded livestock population included about 720,000 cattle, 820,000 sheep and 171,000 donkeys. During the 1933–34 drought, more than half the cattle in the Maasai Reserve died.</p>
+    </div>
+
+    <div class="fact-strip">
+      <strong>Key figures:</strong> 720,000 cattle · 820,000 sheep · 171,000 donkeys (Kenya, 1930).
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 11 -->
+<section class="scene" data-scene="10">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 11 · MAASAI SOCIETY</div>
+        <h3>Chiefs, warriors and social change</h3>
+      </div>
+      <span class="scene-tag">Society</span>
+    </div>
+
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <rect width="800" height="280" fill="#e9ddc2"/>
+        <path d="M0 215Q200 190 400 215T800 205V280H0Z" fill="#b49a69"/>
+        <path d="M110 190l75-95 75 95Z" fill="#96754d"/>
+        <path d="M125 190v-65h120v65" fill="#c7a878"/>
+        <path d="M150 190v-38h70v38" fill="#5b4b37"/>
+        <circle cx="410" cy="105" r="23" fill="#7c5138"/>
+        <path d="M380 135l30-10 30 10 18 72h-96Z" fill="#a33f35"/>
+        <path d="M410 126v78m-30-40h60" stroke="#5c382d" stroke-width="5"/>
+        <path d="M510 190l40-80 40 80Z" fill="#8a6d49"/>
+        <path d="M525 190v-45h50v45" fill="#c6a477"/>
+        <path d="M630 180q30-35 60 0m-60 0v25m60-25v25" stroke="#5d4b35" stroke-width="6" fill="none"/>
+        <text x="400" y="35" text-anchor="middle" font-size="20" fill="#594b38">Traditional roles and changing power</text>
+      </svg>
+    </div>
+
+    <div class="scene-text">
+      <p>Traditional Maasai society was organised around age groups. Elders formed the ruling group, took decisions through councils and helped settle disputes. Younger men became warriors, responsible for protecting the community and its cattle.</p>
+      <p>British colonial officials appointed chiefs and restricted warfare and cattle raids. This weakened traditional authority. Some chiefs became wealthy through their official positions, trade and money-lending, while poorer pastoralists who lost their herds often had to seek work in towns.</p>
+      <p>Figure 17 describes a traditional ritual associated with young men becoming warriors. The journey lasted about four months and ended with a ceremonial run to the homestead.</p>
+    </div>
+
+    <div class="fact-strip">
+      <strong>Social change:</strong> Colonial rule altered traditional authority and increased differences between wealthy and poor pastoralists.
+    </div>
+  </div>
+</section>
+
+<!-- SCENE 12 -->
+<section class="scene" data-scene="11">
+  <div class="scene-card">
+    <div class="scene-top">
+      <div>
+        <div class="scene-number">SCENE 12 · CONCLUSION AND RECAP</div>
+        <h3>Pastoralists in a changing world</h3>
+      </div>
+      <span class="scene-tag">Chapter recap</span>
+    </div>
+
+    <div class="visual">
+      <svg viewBox="0 0 800 280" role="img">
+        <rect width="800" height="280" fill="#e6e0cb"/>
+        <circle cx="660" cy="65" r="34" fill="#e5b65d"/>
+        <path d="M0 190Q180 155 350 190T800 185V280H0Z" fill="#9ca77b"/>
+        <path d="M0 225Q220 195 420 225T800 215V280H0Z" fill="#758b65"/>
+        <path d="M85 185q35-55 70 0m-70 0v30m70-30v30" fill="none" stroke="#5c4936" stroke-width="7"/>
+        <path d="M210 190q35-55 70 0m-70 0v30m70-30v30" fill="none" stroke="#5c4936" stroke-width="7"/>
+        <path d="M365 185q35-55 70 0m-70 0v30m70-30v30" fill="none" stroke="#5c4936" stroke-width="7"/>
+        <path d="M530 190q35-55 70 0m-70 0v30m70-30v30" fill="none" stroke="#5c4936" stroke-width="7"/>
+        <path d="M680 190q35-55 70 0m-70 0v30m70-30v30" fill="none" stroke="#5c4936" stroke-width="7"/>
+        <text x="400" y="38" text-anchor="middle" font-size="21" fill="#46533d">Mobility · Livelihood · Adaptation</text>
+      </svg>
+    </div>
+
+    <div class="scene-text">
+      <p>Pastoralism is a way of life based on the rearing of animals and the movement of herds in search of pasture and water. Pastoral communities developed seasonal routes and relationships with farmers, traders and other groups.</p>
+      <p>Colonial laws, forest restrictions, grazing taxes, borders and permits reduced their freedom of movement. These changes affected livelihoods in India and Africa. Drought and the loss of grazing land added to their difficulties.</p>
+      <p>Pastoralists responded in different ways: some reduced herd sizes, searched for new pastures, combined herding with cultivation or trade, and took up other kinds of work.</p>
+      <p>Figure 18 shows a Raika shepherd with sheep on the Jaipur highway, reminding us that pastoral migration continued even as the world around pastoralists changed.</p>
+    </div>
+
+    <div class="fact-strip">
+      <strong>Final thought:</strong> Pastoralists adapted to changing environments and political conditions, but their mobility and traditional livelihoods were deeply affected.
+    </div>
+  </div>
+</section>
+</main></div>
+<footer>Animation By Pratik Roy<br>Study Extraordinary</footer>
+<style>
+#voice-panel{margin:18px 0;padding:16px;background:#203541;border:1px solid rgba(255,255,255,.2);border-radius:16px;color:#f4ecd9}
+#voice-panel .vp-title{font-weight:800;margin-bottom:10px;letter-spacing:.5px}
+#voice-panel .vp-row{display:flex;flex-wrap:wrap;gap:8px}
+#voice-panel button{border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:10px 13px;background:#344d5a;color:#fff;cursor:pointer;font:inherit;font-size:13px}
+#voice-panel button.primary{background:#e9bd68;color:#17232b;font-weight:800}
+#voice-panel button:disabled{opacity:.4;cursor:not-allowed}
+#voice-status{margin-top:12px;color:#cbd8d4;font-size:13px;line-height:1.5;min-height:20px}
+#voice-status.playing{color:#a9dda8}
+.voice-transcript{margin:14px 0 0;padding:14px 16px;border-left:3px solid var(--gold);border-radius:8px;background:#ffffff0b;color:#f0e8d8;line-height:1.8;font-size:14px;white-space:pre-line}
+footer{margin-top:25px;padding:20px 8px 8px;border-top:1px solid rgba(255,255,255,.13);text-align:center;color:#e9bd68;font-weight:800;letter-spacing:.6px;line-height:1.8;font-size:13px}
+@media(max-width:500px){#voice-panel button{padding:9px 10px;font-size:12px}}
+</style>
+<script>
+(function(){
+'use strict';
+const narration={"en":{"s0":"Pastoralists are people whose livelihoods depend substantially on raising and tending animals. Nomads do not live permanently in one place; they move from one area to another to earn a living. Their journeys are usually planned around seasons, rainfall, grass, water and the needs of their herds. Pastoralism is an important way of life in many parts of India and Africa. This chapter explores pastoral communities, colonial rule and adaptation.","s1":"The Gujjar Bakarwals of Jammu and Kashmir herd goats and sheep. In winter they stay in the lower Siwalik hills, where scrub forests provide pasture. Around the end of April, families join a kafila, cross the Pir Panjal passes and move towards the Kashmir Valley. They return by the end of September. Gaddi shepherds move between the Siwalik hills and Lahul-Spiti. Gujjar cattle herders of Garhwal and Kumaon move between the bhabar forests and high bugyals. Bhotiyas, Sherpas and Kinnauris also practise seasonal movement.","s2":"Pastoralists also live on plateaus, plains and in deserts. The Dhangars of Maharashtra spend the monsoon on the semi-arid central plateau. After the bajra harvest in October, they travel to the Konkan. Their sheep graze on harvested fields and manure the soil; farmers give them rice. In Karnataka and Andhra Pradesh, Gollas herd cattle, while Kurumas and Kurubas raise sheep and goats. Banjaras travel widely and exchange cattle and goods for grain and fodder. Raikas combine cultivation with pastoralism; Maru Raikas herd camels. Maldharis move across the Rann of Kutch.","s3":"Pastoral life depends on detailed knowledge of the environment: where grass and water are available, when to move, and how long a herd can remain in one place. Pastoralists and farmers often support one another. Dhangar sheep eat stubble and manure fields, while shepherds receive rice. Banjaras trade cattle and goods. Camel herders attend fairs at Balotra and Pushkar. Raika genealogists preserve community history through oral traditions. Sources A and B also draw attention to work within pastoral households, including herding and taking dairy products to markets.","s4":"Colonial rule changed pastoral life through several policies. Waste Land Rules brought uncultivated areas under cultivation, although many such areas were used as pasture. Forest Acts classified forests as Reserved or Protected. Pastoralists were excluded from Reserved forests; in Protected forests, customary rights were restricted and permits controlled the length of stay. The Criminal Tribes Act of 1871 labelled many communities as criminal by birth and restricted their movement. A grazing tax was imposed, and passes recorded animals and tax payments. Source C is associated with H. S. Gibson in 1913; Source D is from the Royal Commission on Agriculture, 1928.","s5":"Colonial restrictions reduced pasture and limited movement. When herds could not move between seasonal grazing grounds, animals repeatedly used smaller areas. Grass became scarce, land quality declined and livestock deteriorated. During scarcity and famine, many animals died. Pastoralists adapted by reducing herd sizes, finding new pastures or changing routes. Some wealthier herders bought land or entered cultivation and trade. Poorer herders borrowed money, lost animals or became labourers. After 1947, Raikas could no longer take camels into Sindh. Some moved towards Haryana after harvests, where sheep grazed on stubble and manured fields.","s6":"More than half of the world's pastoral population lives in Africa, and the chapter notes that over twenty-two million Africans depended on pastoral activities. Communities include Bedouins, Berbers, Maasai, Somali, Boran and Turkana. They raise cattle, camels, goats, sheep and donkeys in arid and semi-arid regions. Livestock provide milk, meat, skins and wool. Many pastoralists also trade, transport goods, cultivate land or take up other work. The chapter focuses especially on the Maasai of East Africa.","s7":"Before colonial rule, Maasailand extended from northern Kenya to the steppes of northern Tanzania. In 1885, a boundary divided the region between British Kenya and German Tanganyika. Some of the best grazing land was taken for white settlement, pushing the Maasai into a smaller and drier area. They lost about sixty per cent of their pre-colonial land. Cultivation and game reserves reduced grazing areas further. The Serengeti National Park was created over 14,760 square kilometres of Maasai grazing land.","s8":"Colonial borders and permits restricted pastoral movement in Africa. Maasai herders were increasingly confined to reserves and needed permission to leave them with their livestock. Access to markets and trade could also be restricted. The chapter describes Kaokoland herders in Namibia, whose traditional movement between Kaokoland and Ovamboland was disrupted by territorial boundaries. Source E records their hardship in 1949. Source F reproduces a police instruction dated 24 November 1937, which restricted ordinary visiting passes except in special circumstances.","s9":"Drought is especially dangerous when pastoralists cannot move their herds to better pasture. The chapter records that in 1930 the Maasai region of Kenya had about 720,000 cattle, 820,000 sheep and 171,000 donkeys. During the severe drought of 1933 and 1934, more than half the cattle in the Maasai Reserve died. Reduced grazing land and restrictions on mobility made the effects of drought much worse.","s10":"Traditional Maasai society had two important age-based groups: elders and warriors. Elders formed councils, made community decisions and settled disputes. Warriors were younger men responsible for protecting the community. Under colonial rule, the British appointed chiefs and restricted raiding and warfare, weakening traditional authority. Some appointed chiefs became wealthy through income, trade, lending and buying animals or land. Poor pastoralists who lost their herds often sought work in towns. Figure 17 describes a traditional journey of about four months before young men entered warrior status; it ended with a ceremonial run to the homestead.","s11":"The chapter shows that pastoralists in India and Africa were deeply affected by colonial laws, borders, loss of grazing land and drought. Restrictions on movement made it harder to reach seasonal pastures, and the remaining land was often overused. Yet pastoralists adapted: they changed routes, reduced herds, combined herding with cultivation or trade, and found other work. Figure 18 shows a Raika shepherd with sheep on the Jaipur highway. Pastoralism is not simply a relic of the past; it remains a livelihood shaped by mobility, environmental knowledge and adaptation."},"bn":{"s0":"পশুপালক হলেন সেইসব মানুষ, যাঁদের জীবিকা প্রধানত পশু পালন ও দেখাশোনার উপর নির্ভরশীল। যাযাবররা স্থায়ীভাবে এক জায়গায় থাকেন না; জীবিকার জন্য এক অঞ্চল থেকে অন্য অঞ্চলে যান। তাঁদের যাত্রা ঋতু, বৃষ্টিপাত, ঘাস, জল এবং পশুর প্রয়োজন অনুযায়ী পরিকল্পিত হয়। ভারত ও আফ্রিকার বহু অঞ্চলে পশুপালন একটি গুরুত্বপূর্ণ জীবনপদ্ধতি। এই অধ্যায়ে পশুপালক সমাজ, ঔপনিবেশিক শাসন এবং পরিবর্তিত পরিস্থিতির সঙ্গে তাঁদের মানিয়ে নেওয়ার কথা আলোচনা করা হয়েছে।","s1":"জম্মু ও কাশ্মীরের গুজ্জর বকরওয়ালরা ছাগল ও ভেড়া পালন করেন। শীতকালে তাঁরা শিবালিক পাহাড়ের নিচু অঞ্চলে থাকেন, যেখানে ঝোপঝাড়ের বন পশুদের চারণভূমি দেয়। এপ্রিলের শেষের দিকে কয়েকটি পরিবার কাফিলা গঠন করে পীর পাঞ্জাল গিরিপথ পেরিয়ে কাশ্মীর উপত্যকার দিকে যায়। সেপ্টেম্বরের শেষে তারা ফিরে আসে। হিমাচলের গাড্ডিরা শিবালিক পাহাড় ও লাহুল-স্পিতির মধ্যে যাতায়াত করেন। গাড়ওয়াল ও কুমায়ুনের গুজ্জররা শীতকালে ভাবর বনে এবং গ্রীষ্মে উঁচু বুগিয়ালে যান। ভুটিয়া, শেরপা ও কিন্নরিরাও ঋতুভিত্তিক চলাচল করেন।","s2":"পশুপালকেরা মালভূমি, সমভূমি ও মরুভূমিতেও বসবাস করেন। মহারাষ্ট্রের ধাঙ্গররা বর্ষাকালে অর্ধ-শুষ্ক মধ্য মালভূমিতে থাকেন। অক্টোবর মাসে বাজরা কাটার পর তাঁরা কোঙ্কনে যান। তাঁদের ভেড়া ফসল কাটার পর জমিতে পড়ে থাকা খড় খায় এবং জমিতে সার দেয়; কৃষকেরা বিনিময়ে চাল দেন। কর্ণাটক ও অন্ধ্রপ্রদেশে গোল্লারা গরু পালন করেন, আর কুরুমা ও কুরুবারা ভেড়া ও ছাগল পালন করেন। বানজারারা দূরদূরান্তে গিয়ে গরু ও পণ্যের বিনিময়ে শস্য ও পশুখাদ্য সংগ্রহ করেন। রাইকারা কৃষিকাজ ও পশুপালন একসঙ্গে করেন; মারু রাইকারা উট পালন করেন। কচ্ছের রণে মালধারিরা চারণভূমির সন্ধানে চলাচল করেন।","s3":"পশুপালনের জন্য পরিবেশ সম্পর্কে গভীর জ্ঞান দরকার। কোথায় ঘাস ও জল পাওয়া যাবে, কখন যাত্রা করতে হবে এবং কতদিন একটি স্থানে থাকা যাবে—এসব রাখালদের জানতে হয়। পশুপালক ও কৃষকেরা একে অপরকে সাহায্য করতেন। ধাঙ্গরদের ভেড়া ফসলের অবশিষ্টাংশ খেত এবং জমিতে সার দিত; বিনিময়ে রাখালরা চাল পেতেন। বানজারারা ব্যবসা করতেন। উটপালকেরা বালোটরা ও পুষ্করের মেলায় যেতেন। রাইকা বংশলেখকেরা মৌখিক ঐতিহ্যের মাধ্যমে সম্প্রদায়ের ইতিহাস সংরক্ষণ করতেন। A ও B সূত্রে পশুপালক পরিবারের কাজের কথাও রয়েছে—যেমন পশু চরানো এবং দুধজাত পণ্য বাজারে নিয়ে যাওয়া।","s4":"ঔপনিবেশিক শাসন কয়েকটি নীতির মাধ্যমে পশুপালকদের জীবন বদলে দেয়। ওয়েস্ট ল্যান্ড রুলসের মাধ্যমে অনাবাদি বলে চিহ্নিত জমি চাষের আওতায় আনা হয়, যদিও সেই জমির অনেকটাই চারণভূমি ছিল। বন আইন অনুযায়ী বনকে সংরক্ষিত ও সুরক্ষিত ভাগে ভাগ করা হয়। সংরক্ষিত বনে পশুপালকদের প্রবেশ নিষিদ্ধ ছিল; সুরক্ষিত বনে প্রচলিত অধিকার সীমিত হয় এবং অনুমতিপত্রের মাধ্যমে থাকার সময় নিয়ন্ত্রণ করা হয়। ১৮৭১ সালের Criminal Tribes Act বহু সম্প্রদায়কে জন্মগতভাবে অপরাধী বলে চিহ্নিত করে চলাচলে বাধা দেয়। পশু চরানোর করও আরোপ করা হয়। C সূত্রে ১৯১৩ সালের এইচ. এস. গিবসনের মতামত এবং D সূত্রে ১৯২৮ সালের রয়্যাল কমিশন অন এগ্রিকালচারের বিবরণ রয়েছে।","s5":"ঔপনিবেশিক বিধিনিষেধে চারণভূমি কমে যায় এবং চলাচল সীমিত হয়। পশুর পাল ঋতুভিত্তিক চারণভূমিতে যেতে না পারায় ছোট জমিতে বারবার চরতে থাকে। ঘাস কমে, জমির গুণমান নষ্ট হয় এবং পশুর স্বাস্থ্য খারাপ হয়। অভাব ও দুর্ভিক্ষে বহু পশু মারা যায়। পশুপালকেরা পশুর পাল ছোট করেন, নতুন চারণভূমি খোঁজেন বা যাত্রাপথ বদলান। ধনী পশুপালকদের কেউ জমি কিনে কৃষিকাজ বা ব্যবসায় যুক্ত হন। দরিদ্ররা ঋণ নেন, পশু হারান বা শ্রমিকে পরিণত হন। ১৯৪৭ সালের পর রাইকারা আর সিন্ধুতে উট চরাতে যেতে পারতেন না। কেউ কেউ হরিয়ানার দিকে যান, যেখানে ফসল কাটার পর ভেড়া চরানো যেত।","s6":"বিশ্বের পশুপালক জনগোষ্ঠীর অর্ধেকেরও বেশি আফ্রিকায় বসবাস করেন। অধ্যায়ে বলা হয়েছে, দুই কোটিরও বেশি আফ্রিকান মানুষের জীবিকা পশুপালনের উপর নির্ভরশীল ছিল। বেদুইন, বেরবার, মাসাই, সোমালি, বোরান ও তুরকানা পরিচিত পশুপালক সম্প্রদায়। তাঁরা শুষ্ক ও অর্ধশুষ্ক অঞ্চলে গরু, উট, ছাগল, ভেড়া ও গাধা পালন করেন। পশু থেকে দুধ, মাংস, চামড়া ও পশম পাওয়া যায়। অনেকে ব্যবসা, পরিবহণ, কৃষিকাজ বা অন্য কাজও করেন। এই অধ্যায়ে বিশেষভাবে পূর্ব আফ্রিকার মাসাইদের জীবন আলোচনা করা হয়েছে।","s7":"ঔপনিবেশিক শাসনের আগে মাসাইদের ভূমি উত্তর কেনিয়া থেকে উত্তর তানজানিয়ার তৃণভূমি পর্যন্ত বিস্তৃত ছিল। ১৮৮৫ সালে এই অঞ্চল ব্রিটিশ কেনিয়া ও জার্মান টাঙ্গানিকার মধ্যে ভাগ হয়। সেরা চারণভূমির কিছু অংশ শ্বেতাঙ্গ বসতি স্থাপনকারীদের দখলে যায়। মাসাইরা ছোট ও শুষ্ক অঞ্চলে ঠেলে দেওয়া হয় এবং তাঁদের পূর্বতন ভূমির প্রায় ষাট শতাংশ হারান। চাষের জমি ও বন্যপ্রাণী সংরক্ষিত অঞ্চল চারণভূমি আরও কমিয়ে দেয়। সেরেঙ্গেটি জাতীয় উদ্যান মাসাইদের ১৪,৭৬০ বর্গকিলোমিটার চারণভূমির উপর প্রতিষ্ঠিত হয়।","s8":"আফ্রিকায় ঔপনিবেশিক সীমান্ত ও অনুমতিপত্র পশুপালকদের চলাচল সীমিত করে। মাসাইদের নির্দিষ্ট সংরক্ষিত অঞ্চলে থাকতে বাধ্য করা হয় এবং পশু নিয়ে বাইরে যেতে অনুমতি লাগত। বাজার ও ব্যবসার সুযোগও সীমিত হয়। নামিবিয়ার কাওকোল্যান্ডের পশুপালকেরা আগে কাওকোল্যান্ড ও ওভাম্বোল্যান্ডের মধ্যে যাতায়াত করতেন; নতুন সীমান্ত তাঁদের চলাচল ব্যাহত করে। E সূত্রে ১৯৪৯ সালে তাঁদের দুর্দশার কথা রয়েছে। F সূত্রে ২৪ নভেম্বর ১৯৩৭ সালের পুলিশি নির্দেশে বিশেষ পরিস্থিতি ছাড়া সাধারণ ভ্রমণ-পাস না দেওয়ার কথা বলা হয়।","s9":"পশুপালকদের জন্য খরা বিপজ্জনক, বিশেষ করে যখন তাঁরা পশু নিয়ে ভালো চারণভূমিতে যেতে পারেন না। অধ্যায়ে ১৯৩০ সালে কেনিয়ার মাসাই অঞ্চলে প্রায় ৭ লক্ষ ২০ হাজার গরু, ৮ লক্ষ ২০ হাজার ভেড়া এবং ১ লক্ষ ৭১ হাজার গাধার কথা বলা হয়েছে। ১৯৩৩ ও ১৯৩৪ সালের ভয়াবহ খরায় মাসাই সংরক্ষিত অঞ্চলের অর্ধেকেরও বেশি গরু মারা যায়। চারণভূমি কমে যাওয়া এবং চলাচলে বাধা খরার প্রভাবকে আরও ভয়াবহ করে তোলে।","s10":"ঐতিহ্যগত মাসাই সমাজে দুটি গুরুত্বপূর্ণ বয়সভিত্তিক গোষ্ঠী ছিল—প্রবীণ ও যোদ্ধা। প্রবীণরা পরিষদে বসে সিদ্ধান্ত নিতেন এবং বিবাদ মেটাতেন। তরুণ যোদ্ধারা সম্প্রদায়কে রক্ষা করতেন। ঔপনিবেশিক শাসনে ব্রিটিশরা নিজেদের পছন্দমতো প্রধান নিয়োগ করে এবং পশু লুঠ ও যুদ্ধ সীমিত করে। এতে ঐতিহ্যগত কর্তৃত্ব দুর্বল হয়। কিছু প্রধান আয়, ব্যবসা, ঋণ দেওয়া এবং পশু বা জমি কেনার মাধ্যমে ধনী হন। দরিদ্র পশুপালকেরা পশু হারিয়ে শহরে কাজ খুঁজতে যান। চিত্র ১৭-তে যোদ্ধার মর্যাদা পাওয়ার আগে তরুণদের প্রায় চার মাসের ঐতিহ্যগত যাত্রার কথা বলা হয়েছে, যার শেষে তারা বসতিতে আনুষ্ঠানিক দৌড়ে পৌঁছাত।","s11":"এই অধ্যায়ে দেখা যায়, ভারত ও আফ্রিকার পশুপালকেরা ঔপনিবেশিক আইন, সীমান্ত, চারণভূমি হারানো এবং খরার কারণে গভীরভাবে প্রভাবিত হন। চলাচলে বাধা থাকায় ঋতুভিত্তিক চারণভূমিতে পৌঁছানো কঠিন হয় এবং অবশিষ্ট জমি অতিরিক্ত ব্যবহারে নষ্ট হয়। তবু পশুপালকেরা পথ বদলান, পশুর পাল ছোট করেন, কৃষিকাজ বা ব্যবসার সঙ্গে পশুপালন চালান এবং অন্য কাজ খোঁজেন। চিত্র ১৮-তে জয়পুরের মহাসড়কে ভেড়া নিয়ে এক রাইকা রাখালকে দেখা যায়। পশুপালন অতীতের বিষয় নয়; পরিবেশ সম্পর্কে জ্ঞান, চলাচল ও অভিযোজনের উপর নির্ভর করে এটি আজও গুরুত্বপূর্ণ।"},"hi":{"s0":"पशुपालक वे लोग हैं जिनकी आजीविका मुख्य रूप से पशुओं को पालने और उनकी देखभाल पर निर्भर करती है। घुमंतू लोग स्थायी रूप से एक जगह नहीं रहते; वे रोज़गार के लिए एक क्षेत्र से दूसरे क्षेत्र में जाते हैं। उनकी यात्राएँ मौसम, वर्षा, घास, पानी और पशुओं की ज़रूरतों के अनुसार तय होती हैं। भारत और अफ्रीका के कई भागों में पशुपालन जीवन का एक महत्त्वपूर्ण तरीका है। यह अध्याय पशुपालक समुदायों, औपनिवेशिक शासन और उनके अनुकूलन की चर्चा करता है।","s1":"जम्मू और कश्मीर के गुज्जर बकरवाल बकरियाँ और भेड़ें पालते हैं। सर्दियों में वे शिवालिक की निचली पहाड़ियों में रहते हैं, जहाँ झाड़ीदार वन चरागाह देते हैं। अप्रैल के अंत में परिवार काफिला बनाकर पीर पंजाल दर्रों से कश्मीर घाटी की ओर जाते हैं और सितंबर के अंत तक लौट आते हैं। हिमाचल के गद्दी चरवाहे शिवालिक और लाहुल-स्पीति के बीच मौसमी यात्रा करते हैं। गढ़वाल और कुमाऊँ के गुज्जर सर्दियों में भाबर के जंगलों और गर्मियों में ऊँचे बुग्यालों में जाते हैं। भोटिया, शेरपा और किन्नौरी भी मौसमी आवाजाही करते हैं।","s2":"पशुपालक पठारों, मैदानों और रेगिस्तानी क्षेत्रों में भी रहते हैं। महाराष्ट्र के धनगर मानसून में अर्ध-शुष्क मध्य पठार पर रहते हैं। अक्टूबर में बाजरा काटने के बाद वे कोंकण जाते हैं। उनकी भेड़ें कटाई के बाद खेतों में बचा ठूँठ खाती हैं और खेतों में खाद डालती हैं; किसान बदले में चावल देते हैं। कर्नाटक और आंध्र प्रदेश में गोल्ला मवेशी पालते हैं, जबकि कुरुमा और कुरुबा भेड़-बकरियाँ पालते हैं। बंजारे दूर-दूर तक जाकर मवेशियों और सामान के बदले अनाज तथा चारा लेते हैं। रायका खेती और पशुपालन दोनों करते हैं; मारू रायका ऊँट पालते हैं। कच्छ के रण में मालधारी चरागाह खोजते हुए चलते हैं।","s3":"पशुपालन के लिए पर्यावरण का गहरा ज्ञान आवश्यक था। चरवाहों को पता होना चाहिए कि घास और पानी कहाँ मिलेगा, कब यात्रा करनी है और एक जगह कितने समय रुकना है। पशुपालक और किसान एक-दूसरे की मदद करते थे। धनगरों की भेड़ें कटाई के बाद खेतों में बचा ठूँठ खातीं और खाद देतीं; बदले में चरवाहों को चावल मिलता। बंजारे व्यापार करते थे। ऊँट पालने वाले बालोतरा और पुष्कर के मेलों में जाते थे। रायका वंशावलीकार मौखिक परंपराओं से समुदाय का इतिहास सुरक्षित रखते थे। स्रोत A और B पशुपालक परिवारों के काम, जैसे पशु चराना और दुग्ध उत्पाद बाजार तक पहुँचाना, दिखाते हैं।","s4":"औपनिवेशिक शासन ने कई नीतियों से पशुपालकों का जीवन बदल दिया। वेस्ट लैंड रूल्स के तहत खेती योग्य बनाने के लिए ऐसी जमीन ली गई जिसे बेकार कहा गया, जबकि उसका उपयोग चरागाह के रूप में होता था। वन कानूनों ने जंगलों को आरक्षित और संरक्षित श्रेणियों में बाँटा। आरक्षित जंगलों में पशुपालकों का प्रवेश बंद था; संरक्षित जंगलों में अधिकार सीमित किए गए और परमिट से रहने की अवधि तय होती थी। 1871 के क्रिमिनल ट्राइब्स एक्ट ने कई समुदायों को जन्म से अपराधी बताकर उनकी आवाजाही रोकी। चराई कर भी लगाया गया। स्रोत C में 1913 के एच. एस. गिब्सन का दृष्टिकोण और स्रोत D में 1928 के रॉयल कमीशन ऑन एग्रीकल्चर का विवरण है।","s5":"औपनिवेशिक प्रतिबंधों से चरागाह कम हुए और आवाजाही सीमित हुई। जब झुंड मौसमी चरागाहों तक नहीं जा सके, तो छोटे क्षेत्रों में बार-बार चरने लगे। घास कम हुई, भूमि की गुणवत्ता घटी और पशुओं का स्वास्थ्य बिगड़ा। अकाल और कमी के समय अनेक पशु मर गए। पशुपालकों ने झुंड छोटे किए, नए चरागाह खोजे या रास्ते बदले। कुछ धनी पशुपालकों ने जमीन खरीदी या खेती और व्यापार अपनाया। गरीब पशुपालक कर्ज़ में डूबे, पशु खोए या मजदूर बन गए। 1947 के बाद रायका सिंध में ऊँट चराने नहीं जा सके। कुछ हरियाणा की ओर गए, जहाँ फसल कटने के बाद भेड़ें चर सकती थीं।","s6":"दुनिया की आधे से अधिक पशुपालक आबादी अफ्रीका में रहती है। अध्याय के अनुसार दो करोड़ बीस लाख से अधिक अफ्रीकी पशुपालन पर निर्भर थे। बेदुइन, बेरबर, मसाई, सोमाली, बोरान और तुर्काना प्रमुख समुदाय हैं। वे शुष्क और अर्ध-शुष्क क्षेत्रों में गाय, ऊँट, बकरी, भेड़ और गधे पालते हैं। पशुओं से दूध, मांस, खाल और ऊन मिलते हैं। कई लोग व्यापार, परिवहन, खेती या अन्य काम भी करते हैं। अध्याय विशेष रूप से पूर्वी अफ्रीका के मसाई समुदाय पर ध्यान देता है।","s7":"औपनिवेशिक शासन से पहले मसाईलैंड उत्तरी केन्या से उत्तरी तंजानिया के मैदानों तक फैला था। 1885 में यह क्षेत्र ब्रिटिश केन्या और जर्मन टांगानिका के बीच बाँट दिया गया। अच्छे चरागाहों का कुछ हिस्सा यूरोपीय बसने वालों ने ले लिया। मसाई लोगों को छोटे और अधिक शुष्क क्षेत्र में धकेल दिया गया। उन्होंने अपनी पुरानी जमीन का लगभग साठ प्रतिशत खो दिया। खेती और वन्यजीव अभयारण्यों से चरागाह और कम हुए। सेरेन्गेटी राष्ट्रीय उद्यान मसाई चरागाह की 14,760 वर्ग किलोमीटर भूमि पर बनाया गया।","s8":"अफ्रीका में औपनिवेशिक सीमाओं और परमिटों ने पशुपालकों की आवाजाही रोक दी। मसाई लोगों को आरक्षित क्षेत्रों में रहने के लिए बाध्य किया गया और पशुओं के साथ बाहर जाने के लिए अनुमति चाहिए थी। बाजार और व्यापार तक पहुँच भी सीमित हुई। नामीबिया के काओकोलैंड के चरवाहे पहले काओकोलैंड और ओवाम्बोलैंड के बीच जाते थे; नई सीमाओं ने उनकी आवाजाही रोक दी। स्रोत E में 1949 में उनकी कठिनाइयों का वर्णन है। स्रोत F में 24 नवंबर 1937 का पुलिस निर्देश है, जिसमें विशेष परिस्थिति के अलावा सामान्य यात्रा पास न देने को कहा गया था।","s9":"सूखा पशुपालकों के लिए बहुत खतरनाक होता है, विशेषकर जब वे अपने पशुओं को बेहतर चरागाह तक नहीं ले जा सकते। अध्याय के अनुसार 1930 में केन्या के मसाई क्षेत्र में लगभग 720,000 गायें, 820,000 भेड़ें और 171,000 गधे थे। 1933 और 1934 के भयंकर सूखे में मसाई आरक्षित क्षेत्र के आधे से अधिक मवेशी मर गए। चरागाह की कमी और आवाजाही पर रोक ने सूखे के प्रभाव को और गंभीर बना दिया।","s10":"परंपरागत मसाई समाज में दो महत्त्वपूर्ण आयु-समूह थे—बुज़ुर्ग और योद्धा। बुज़ुर्ग परिषद में निर्णय लेते और विवाद सुलझाते थे। युवा योद्धा समुदाय की रक्षा करते थे। औपनिवेशिक शासन में ब्रिटिश अधिकारियों ने अपने चुने हुए मुखिया नियुक्त किए और छापों तथा युद्ध पर रोक लगाई। इससे पारंपरिक अधिकार कमजोर हुए। कुछ मुखिया आय, व्यापार, उधार देने और पशु या जमीन खरीदने से धनी बने। गरीब पशुपालक अपने पशु खोकर शहरों में काम खोजने लगे। चित्र 17 में योद्धा बनने से पहले युवकों की लगभग चार महीने की पारंपरिक यात्रा का वर्णन है, जिसका अंत बस्ती तक औपचारिक दौड़ से होता था।","s11":"इस अध्याय से पता चलता है कि भारत और अफ्रीका के पशुपालक औपनिवेशिक कानूनों, सीमाओं, चरागाह खोने और सूखे से गहराई से प्रभावित हुए। आवाजाही पर रोक से मौसमी चरागाहों तक पहुँचना कठिन हुआ और बची हुई भूमि का अत्यधिक उपयोग हुआ। फिर भी पशुपालकों ने रास्ते बदले, झुंड छोटे किए, खेती या व्यापार के साथ पशुपालन जारी रखा और अन्य काम खोजे। चित्र 18 में जयपुर राजमार्ग पर भेड़ों के साथ एक रायका चरवाहा दिखाया गया है। पशुपालन अतीत की बात नहीं है; यह आज भी पर्यावरण के ज्ञान, आवाजाही और अनुकूलन पर आधारित जीवन है।"}};
+const scenes=[...document.querySelectorAll('.scene')];
+const dots=[...document.querySelectorAll('.stage-dot')];
+const langSelect=document.getElementById('languageSelect');
+const progressLabel=document.getElementById('progressLabel');
+const progressPercent=document.getElementById('progressPercent');
+const progressFill=document.getElementById('progressFill');
+const panel=document.createElement('section');panel.id='voice-panel';
+panel.innerHTML='<div class="vp-title">🔊 CHAPTER NARRATION</div><div class="vp-row"><button type="button" class="primary" id="vPlay">▶ Play</button><button type="button" id="vPause">Ⅱ Pause</button><button type="button" id="vResume">▶ Resume</button><button type="button" id="vStop">■ Stop</button><button type="button" id="vPrev">← Previous</button><button type="button" id="vNext">Next →</button><button type="button" id="vRestart">↻ Restart</button><button type="button" id="vRecap">★ Recap</button></div><div id="voice-status" role="status" aria-live="polite">Ready. Choose a language and press Play.</div>';
+const header=document.querySelector('header');if(header)header.insertAdjacentElement('afterend',panel);else document.querySelector('.app').prepend(panel);
+const $=id=>document.getElementById(id),status=$('voice-status');
+let index=0,language=langSelect?langSelect.value:'en',running=false,paused=false,speaking=false,pending=null,token=0,voices=[];
+const labels={en:'English',bn:'বাংলা',hi:'हिन्दी'};
+function setStatus(t,on=false){status.textContent=t;status.classList.toggle('playing',on);}
+function sceneText(i){return narration[language]['s'+i]||'';}
+function updateScene(i){index=Math.max(0,Math.min(i,scenes.length-1));scenes.forEach((s,n)=>s.classList.toggle('active',n===index));dots.forEach((d,n)=>d.classList.toggle('active',n===index));const p=Math.round((index+1)/scenes.length*100);if(progressLabel)progressLabel.textContent='Scene '+(index+1)+' of '+scenes.length;if(progressPercent)progressPercent.textContent=p+'%';if(progressFill)progressFill.style.width=p+'%';$('vPrev').disabled=index===0;$('vNext').disabled=index===scenes.length-1;}
+function renderText(){scenes.forEach((scene,i)=>{let box=scene.querySelector('.voice-transcript');if(!box){box=document.createElement('div');box.className='voice-transcript';(scene.querySelector('.scene-card')||scene).appendChild(box);}box.textContent=sceneText(i);box.lang=language==='bn'?'bn-IN':language==='hi'?'hi-IN':'en-IN';});}
+function refreshVoices(){voices=window.speechSynthesis?window.speechSynthesis.getVoices():[];}
+function chooseVoice(){const prefixes=language==='bn'?['bn-in','bn-bd']:language==='hi'?['hi-in']:['en-in','en-us','en-gb'];return voices.find(v=>prefixes.includes(v.lang.toLowerCase()))||voices.find(v=>v.lang.toLowerCase().startsWith(language+'-'))||null;}
+function speakScene(i){if(!('speechSynthesis'in window)||typeof SpeechSynthesisUtterance==='undefined'){running=false;setStatus('Speech synthesis is unavailable here. Open this saved HTML file in Chrome or another browser with Text-to-Speech support.');return;}const text=sceneText(i);if(!text.trim()){running=false;setStatus('Narration text missing for scene '+(i+1)+'.');return;}const my=++token,u=new SpeechSynthesisUtterance(text);u.lang=language==='bn'?'bn-IN':language==='hi'?'hi-IN':'en-IN';u.rate=.9;u.pitch=1;u.volume=1;const voice=chooseVoice();if(voice)u.voice=voice;u.onstart=()=>{if(my!==token)return;speaking=true;setStatus('Playing scene '+(i+1)+' · '+labels[language],true);};u.onend=()=>{if(my!==token)return;speaking=false;if(!running||paused)return;if(pending!==null){const d=pending;pending=null;updateScene(d);speakScene(d);}else if(index<scenes.length-1){updateScene(index+1);speakScene(index);}else{running=false;setStatus('Chapter narration completed. Well done!');}};u.onerror=e=>{if(my!==token)return;speaking=false;if(e.error==='canceled'||e.error==='interrupted')return;running=false;paused=false;setStatus('Speech error: '+e.error+'. Check your device Text-to-Speech service and installed voice for this language.');};try{window.speechSynthesis.speak(u);setTimeout(()=>{if(my===token&&running&&!paused)window.speechSynthesis.resume();},250);}catch(e){running=false;setStatus('Could not start narration: '+e.message);}}
+function play(){if(!('speechSynthesis'in window)){setStatus('This browser does not support speech narration. Try opening the file in Chrome.');return;}if(window.speechSynthesis.speaking)window.speechSynthesis.cancel();token++;running=true;paused=false;speaking=false;pending=null;speakScene(index);}
+function pause(){if('speechSynthesis'in window&&(speaking||window.speechSynthesis.speaking)){window.speechSynthesis.pause();paused=true;setStatus('Narration paused.');}}
+function resume(){if(!('speechSynthesis'in window))return;if(paused){paused=false;running=true;window.speechSynthesis.resume();setStatus('Narration resumed.',true);}else if(!speaking){running=true;if(pending!==null){const d=pending;pending=null;updateScene(d);}speakScene(index);}}
+function stop(){if('speechSynthesis'in window)window.speechSynthesis.cancel();token++;running=false;paused=false;speaking=false;pending=null;setStatus('Narration stopped. Press Play to begin again.');}
+function next(){if(index>=scenes.length-1)return;const d=index+1;updateScene(d);if(running&&speaking){pending=d;setStatus('Next scene selected. Current narration will finish first.',true);}else if(running&&paused){pending=d;setStatus('Next scene selected. Press Resume to continue.');}else{pending=null;setStatus('Scene selected. Press Play to hear it.');}}
+function previous(){if(index<=0)return;const d=index-1;if(running||paused||speaking){if('speechSynthesis'in window)window.speechSynthesis.cancel();token++;running=true;paused=false;speaking=false;pending=null;updateScene(d);speakScene(d);}else{updateScene(d);setStatus('Scene selected. Press Play to hear it.');}}
+function restart(){if('speechSynthesis'in window)window.speechSynthesis.cancel();token++;running=true;paused=false;speaking=false;pending=null;updateScene(0);speakScene(0);}
+function recap(){if('speechSynthesis'in window)window.speechSynthesis.cancel();token++;running=true;paused=false;speaking=false;pending=null;updateScene(scenes.length-1);speakScene(index);}
+$('vPlay').addEventListener('click',play);$('vPause').addEventListener('click',pause);$('vResume').addEventListener('click',resume);$('vStop').addEventListener('click',stop);$('vPrev').addEventListener('click',previous);$('vNext').addEventListener('click',next);$('vRestart').addEventListener('click',restart);$('vRecap').addEventListener('click',recap);
+if(langSelect)langSelect.addEventListener('change',()=>{language=langSelect.value;renderText();if(running||paused||speaking){if('speechSynthesis'in window)window.speechSynthesis.cancel();token++;running=true;paused=false;speaking=false;pending=null;speakScene(index);}else setStatus(labels[language]+' selected. Press Play.');});
+dots.forEach((dot,i)=>dot.addEventListener('click',()=>{if(running&&speaking){updateScene(i);pending=i;setStatus('Selected scene will play after current narration.',true);}else if(running&&paused){updateScene(i);pending=i;setStatus('Scene selected. Press Resume.');}else{updateScene(i);setStatus('Scene selected. Press Play.');}}));
+if('speechSynthesis'in window){refreshVoices();window.speechSynthesis.onvoiceschanged=refreshVoices;}
+renderText();updateScene(0);setStatus('Ready. Choose English, বাংলা or हिन्दी, then press Play.');
+window.addEventListener('pagehide',()=>{if('speechSynthesis'in window)window.speechSynthesis.cancel();});
+})();
+</script>
+</body></html>
